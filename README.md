@@ -26,7 +26,7 @@ A Python-based command-line application designed to perform expense calculations
 ## How to Run
 
 ```bash
-python expense_analyzer.py
+python expense_Analyzer.py
 ```
 
 ## Project Type
